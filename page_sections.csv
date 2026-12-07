@@ -1,0 +1,452 @@
+section_id,page_id,section_text
+PG-001#1,PG-001,"## Can I get a refund?
+Annual plans can be refunded within 30 days of purchase. Monthly plans cannot be refunded once the billing date has passed.
+## Who to contact
+Ask the workspace owner to email billing support."
+PG-002#1,PG-002,"## Eligibility
+Annual Plus and Business plans can be refunded within 30 days of purchase.
+## Monthly plans
+Monthly plans are not refunded once the billing date has passed."
+PG-003#1,PG-003,"## Upgrades
+Upgrades apply immediately.
+## Downgrades
+| Change | When |
+|---|---|
+| Upgrade | Immediately |
+| Downgrade | Next renewal date |
+Downgrades take effect at the next renewal date."
+PG-004#1,PG-004,"## Connect Slack
+Open workspace settings and choose Connections.
+Pick Slack, sign in, and authorise access.
+## Choose channels
+Then pick which teamspace channels to link."
+PG-005#1,PG-005,"## Guest access
+Owner approval is needed before inviting a guest.
+Guests can only see pages shared with them.
+## Limits
+Guests are limited to shared pages."
+PG-006#1,PG-006,"## Agenda
+Vector store indexing; retrieval logging; owners for next sprint.
+## Action items
+Noor to confirm the index refresh schedule before the next sync."
+PG-007#1,PG-007,"## Steps
+Remove the seat from the workspace members list. Transfer page ownership to the team lead. Revoke any guest links that point to pages the employee created, and"
+PG-008#1,PG-008,"## Permission levels
+Teamspace permission levels and how to change them.
+Open the teamspace settings and choose a level for each member."
+PG-009#1,PG-009,"## Where invoices appear
+Invoices are under Billing, then Invoice history.
+## Getting a receipt
+Download the PDF from any paid invoice row.
+## VAT line items
+EU customers see VAT as a separate line."
+PG-010#1,PG-010,"## Two-factor login
+All members must turn on two-factor login. Workspace owners can check status in Members.
+## SSO setup
+SSO is available on Business plans only."
+PG-011#1,PG-011,"## Phases
+| Phase | Owner | Date |  |
+|---|---|---|---|
+| Pilot | Ops lead | 2026-09-21 |  |
+| Rollout | People team | 2026-10-05 | Notes |
+## Owners
+Each phase has one named owner."
+PG-012#1,PG-012,"## Connect Google Drive
+Open Settings, then Connections.
+Choose Google Drive and sign in.
+## Confirm access
+Select the folders to share with the teamspace."
+PG-013#1,PG-013,"## How to cancel at renewal
+Open Billing settings and choose Cancel plan before the renewal date.
+## What happens to access
+Access continues until the end of the paid period."
+PG-014#1,PG-014,"## Data retention
+Workspace content is kept for 30 days after deletion.
+Workspace content is kept for 30 days after deletion.
+## Encryption
+Data is encrypted in transit and at rest."
+PG-015#1,PG-015,"## Adding a card
+Open Billing settings and select Add payment method.
+## Invoice billing
+Business plans can pay by invoice from the same page."
+PG-016#1,PG-016,"Pilot kickoff agreed for the new onboarding flow; owners follow up on the checklist before the next team sync on Friday."
+PG-017#1,PG-017,"## Weekly syncs
+Weekly AI Platform sync notes are filed under this hub, newest first.
+## Planning
+Quarterly planning notes and the roadmap draft live in the Planning page."
+PG-018#1,PG-018,"## Which plans include SSO
+SSO and SCIM are available on Business plans only.
+## Enable SSO
+The workspace owner opens Settings, then Security, and connects the identity provider."
+PG-019#1,PG-019,"## Supported integrations
+| Integration | Plan needed |  |  |
+|---|---|---|---|
+| Slack | Free |  | Plus |
+| Jira | Plus |  |  |
+| GitHub | Plus | Business |  |
+Slack, Jira and GitHub can each be connected from Settings, under Connections."
+PG-020#1,PG-020,"## Invite steps
+1. Open Settings and choose Members.
+2. Click Invite and enter each person's email.
+## Permissions
+Choose whether each new member is a guest, member or admin, and then"
+PG-021#1,PG-021,"## When does a retry happen?
+If a card payment fails, Notion retries it on a fixed schedule over the following days.
+## Who gets notified?
+Workspace owners receive an email each time a payment fails."
+PG-022#1,PG-022,"## Reporting a suspected leak
+Anyone who suspects personal data has left the workspace must tell the security team at once.
+## After the report
+The security team logs the incident and decides who to inform next."
+PG-023#1,PG-023,"## Duplicate a page
+Open the page menu and choose Duplicate. The copy is placed next to the original.
+To use a template, pick it from the Templates gallery
+and edit the copy."
+PG-024#1,PG-024,"## When are monthly plans charged?
+Billing starts on the first of each month. Charges run on that date for the month ahead.
+## Refunds
+There are no refunds for monthly plans after the billing date."
+PG-025#1,PG-025,"## Steps
+1. Open the page you want to share and select Share.
+2. Type the guest's work email and choose Invite.
+## Choose page-level access
+Guests can view, comment on or edit a single page without joining the teamspace."
+PG-026#1,PG-026,"## Before you start
+Only workspace owners can connect Slack.
+## Permissions
+| Role | Can connect | Can approve |  |
+|---|---|---|---|
+| Owner | Yes | Yes |  |
+| Member | No | No | Yes |"
+PG-027#1,PG-027,"## Who sees a private page?
+Only people you invite to the page can open it.
+## Can guests see it?
+Guests see only the pages they were shared on.
+## Can teamspace owners see it?
+Owners see a private page only after they are added as members."
+PG-028#1,PG-028,"## Steps
+1. Open Settings and choose Members.
+Only workspace owners can change roles.
+2. Pick the member and select a new role."
+PG-029#1,PG-029,"## Prerequisites
+You need an Okta admin account and the workspace owner role.
+## Steps
+1. Copy the SAML metadata URL from Notion settings.
+2. Add the app in Okta and paste the metadata.
+3. Run a test login before you enforce SSO."
+PG-030#1,PG-030,"## Restore
+Open Trash in the sidebar and find the page.
+Open Trash in the sidebar and find the page.
+Select Restore to bring it back to its original location."
+PG-031#1,PG-031,"## Before you import
+Export your Confluence space as HTML and zip the files.
+## Attachments
+Attachments under 5 MB come across with the page, but larger files are skipped and listed in the import log so you can re-upload them manually after the"
+PG-032#1,PG-032,"## When you are charged
+Monthly plans are charged on the billing date each month, and the charge is taken from the card on file.
+## Refunds
+Charges on monthly plans are not refunded once the billing date has passed."
+PG-033#1,PG-033,"## How the charge is calculated
+Upgrading mid-cycle charges the price difference for the rest of the current billing period, prorated by days left. The new seat count applies from the upgrade time."
+PG-034#1,PG-034,"## Invoice table
+| Seat | Plan | Amount |  |
+|---|---|---|---|
+| 12 | Business | $240 | Paid |
+| 3 | Plus | $36 |  |"
+PG-035#1,PG-035,"## Accepted methods
+Cards (Visa, Mastercard, Amex) and bank debit where supported. Annual Business plans can pay by wire.
+## Retry schedule
+After a failed card, the charge is retried on days 1, 3 and 7."
+PG-036#1,PG-036,"## How to add a VAT ID
+Open Settings, choose Billing, then add your VAT or tax ID.
+The ID prints on every new invoice after you save it."
+PG-037#1,PG-037,"## Notice period
+Cancelling takes effect at the end of the current billing period. Notion emails the workspace owner a confirmation, and the workspace stays fully active until the period ends, after which the"
+PG-038#1,PG-038,"## Who qualifies
+Accredited schools and registered nonprofits can apply for a discount on Plus and Business. Verification takes about five working days."
+PG-039#1,PG-039,"## Update the contact
+Go to Settings, then Billing, and edit the billing contact email. The change applies to the next invoice only."
+PG-040#1,PG-040,"## Attendees
+Noor, Imani, Dev, Lars.
+## Agenda
+Trace coverage for Help Center, then action items.
+Action: Noor to export Billing pages by Friday. Action: Imani to review the refund page tags."
+PG-041#1,PG-041,"## Owners
+Each teamspace has a named owner who signs off the guest list every quarter.
+## Steps
+Export guests, remove expired contracts, send the list to the owner."
+PG-042#1,PG-042,"## Remove access
+Revoke workspace seats and guest links on the last working day, then move pages to the manager."
+PG-043#1,PG-043,"## Retention periods
+Exported pages are kept for 90 days, then deleted from the shared drive.
+## Who can request
+Only workspace owners may request an export, and each request is logged."
+PG-044#1,PG-044,"## Goals
+Cut time to first login for new hires from five days to one.
+## Owner and timeline
+Owner is Leila Raman. Kickoff 2026-09-21, review 2026-11-02."
+PG-045#1,PG-045,"Only the approved password manager may store shared vault entries. Personal browser password sync is not allowed for work accounts.
+Store each shared login in a team vault with a named owner."
+PG-046#1,PG-046,"| Severity | Response | Notify |
+|---|---|---|
+| High | Contain within 1 hour | Security lead |
+| Low | Log in tracker |  |"
+PG-047#1,PG-047,"## Allowance
+Remote staff receive a one-time equipment allowance of 800 USD for a desk, chair and monitor.
+## Approval
+Get manager approval in writing before ordering, then keep receipts for the expense claim."
+PG-048#1,PG-048,"Keep the current cloud storage vendor. Renew the survey tool for one year, owner Daniel Ortiz. Drop the legacy chat add-on."
+PG-049#1,PG-049,"Kickoff held; onboarding feedback due Friday."
+PG-050#1,PG-050,"## What admins can do
+Teamspace admins can invite and remove members and change page permissions.
+## What admins cannot do
+Teamspace admins cannot change workspace billing settings."
+PG-051#1,PG-051,"## Before you start
+You need to be a teamspace owner to connect Slack.
+## Choose channels
+Pick the Slack channels that should post page updates.
+Then confirm the choice."
+PG-052#1,PG-052,"Sync started 10:00 UTC. Attendees: Leila Raman, Tomasz Nowak, Dele Okonkwo-Hughes, Marguerite Fielding, Sami Haddad, Lena Brandt."
+PG-053#1,PG-053,"## How often am I billed?
+Monthly plans bill on the same day each month. Annual plans bill once a year on the purchase date.
+## Where invoices go
+| Plan | Billing day | Invoice sent to |  |
+|---|---|---|---|
+| Monthly | Purchase day | Owner email |  |
+| Annual | Purchase day | Owner email | Finance inbox |"
+PG-054#1,PG-054,"## Who must enable it
+Workspace owners and admins must turn on two-step verification before they can change workspace settings.
+## Setup
+Use an authenticator app or a security key."
+PG-055#1,PG-055,"## Steps
+1. Open the page and click Share.
+2. Enter the guest's email address.
+3. Set the guest to Can edit and click Invite.
+## Note
+Edit access is granted separately on each page."
+PG-056#1,PG-056,"## Guest seats by plan
+Free plans include up to 10 guest seats. Plus plans include up to 100 guest seats. Business plans include unlimited guest seats."
+PG-057#1,PG-057,"## Remove access on the last day
+Remove the employee from every teamspace and revoke their guest invitations on the final working day. Check that no shared pages depend on their"
+PG-058#1,PG-058,"## Eval results
+Recall@5 on the refund set dropped after the chunker change. Agreed to re-run with 300-word sections.
+## Next steps
+- Ravi to check the Billing & Plans chunks before Friday"
+PG-059#1,PG-059,"## Before you start
+| Field | Value |
+|---|---|
+| Entity ID | Copy from IdP |
+| ACS URL | Copy from workspace settings |
+## Steps
+Open Settings, choose Security, then add a SAML provider and paste the metadata XML."
+PG-060#1,PG-060,"## Retry days
+A declined card is retried on day 1, day 3 and day 7. After the last retry, access pauses.
+## Who to contact
+Reply to the billing email on your invoice and the team will check the card status."
+PG-061#1,PG-061,"## Trash period
+Deleted pages stay in trash for 30 days, then are removed permanently.
+## Restoring
+Only workspace owners can restore a page from trash before the 30 days end."
+PG-062#1,PG-062,"Admins only
+## Export from Confluence
+Export each space as HTML or XML.
+## Import
+Upload the export file in the teamspace import menu and check the page count afterwards."
+PG-063#1,PG-063,"## Charge
+Adding seats mid cycle triggers an immediate charge for the remaining days, and a new invoice is issued.
+## Timing
+Seats removed mid cycle take effect at the next billing date."
+PG-064#1,PG-064,"## Data handling
+Confirm where customer data is stored, who can access it, and whether it is used for model training.
+## Approval
+The security lead signs off before any contract is sent to the vendor."
+PG-065#1,PG-065,"## Week one
+Join the workspace, accept the team invite and set up your profile.
+Join the workspace, accept the team invite and set up your profile.
+Ask your manager which teamspaces you need."
+PG-066#1,PG-066,"## Steps
+Open the Drive file, click Share, copy the link, then paste it on a Notion page and choose Embed."
+PG-067#1,PG-067,"## What changes
+Switching from monthly to annual is done from the billing page. The new annual invoice is issued on the day you switch, and the next monthly charge stops."
+PG-068#1,PG-068,"## Amount and claims
+Eligible staff can claim up to 800 USD for home office equipment. Submit receipts through the expenses form within 60 days of purchase."
+PG-069#1,PG-069,"## Steps
+Open the page, select Share in the top bar, then switch on Share to web. Anyone with the link can view the page without signing in."
+PG-070#1,PG-070,"## By plan tier
+Monthly plans accept cards. Annual Plus and Business plans also accept bank transfer and invoice payment, with invoices issued by the billing team."
+PG-071#1,PG-071,"## Action items
+Noor F. to rerun the retrieval eval on the Help Center set. Ayo to check chunk boundaries on headings before Friday."
+PG-072#1,PG-072,"## When the owner leaves
+The departing owner must add another owner before their last day. Team Policies lists the approver who confirms the transfer in the workspace settings."
+PG-073#1,PG-073,"## Where to switch AI on
+Open Settings and go to Notion AI. Admins can turn AI features on for the whole workspace or limit them to selected teamspaces, and page access still"
+PG-074#1,PG-074,"## Steps
+1. Open Admin settings and go to Security & identity.
+2. Choose Audit log, set the date range, then click Export.
+3. Save the CSV and send it to the security owner."
+PG-075#1,PG-075,"## Setup steps
+1. Create a SAML app in Okta and copy the metadata URL.
+2. Paste it into Settings > Security > SAML SSO.
+## Login test checklist
+- Sign in with a test user in a private window."
+PG-076#1,PG-076,"## Owner permissions
+Only the owner can change billing and delete the workspace.
+## Transfer steps
+New owner accepts the transfer, then the old owner is demoted."
+PG-077#1,PG-077,"## Billing date
+Monthly plans end on the billing date.
+Cancelling mid-cycle keeps access until that date, and no partial refund is issued."
+PG-078#1,PG-078,"### How many guests are included on Plus?
+Plus includes up to 100 guest seats per workspace.
+### Do guests count toward the member limit?
+No, guests are billed separately from full members."
+PG-079#1,PG-079,"## Invite a guest
+1. Open the page and click Share.
+2. Pick an access level.
+| Access | Can edit | Can share |  |
+|---|---|---|---|
+| Can view | No | No |  |
+| Can edit | Yes | No |  |
+| Full access | Yes | Yes | Yes |"
+PG-080#1,PG-080,"Decision: weekly sync moves to Thursdays."
+PG-081#1,PG-081,"## Trash retention
+Deleted pages stay in the Trash for 30 days on Plus and Business plans, and for 90 days on Enterprise, after which they are permanently removed. Restoring a page from Trash brings back its sub-pages and comments but not the"
+PG-082#1,PG-082,"## Connect Google Drive
+1. Open Settings and choose Connections.
+2. Select Google Drive and sign in.
+Only teamspace admins can connect Drive."
+PG-083#1,PG-083,"## Can I invite people during onboarding?
+Yes. Invites entered on the welcome screen are sent as soon as you finish setup.
+## Who can send invites?
+Owners and members with invite rights can add people from Settings."
+PG-084#1,PG-084,"Exceptions
+Service accounts may use a password if the owner approves it in writing.
+## Enforcing SSO
+Turn on enforcement after every member has signed in with SSO."
+PG-085#1,PG-085,"## Removing a seat
+Removing a seat on a Business plan lowers the next invoice from the following billing date.
+## Invoice credits
+Credits appear on the next invoice as a line item. They are not paid out to a card."
+PG-086#1,PG-086,"## Checklist before approval
+1. Confirm the app requests only the scopes it needs.
+2. Check the vendor's data processing terms.
+3. Record the approver in the security log."
+PG-087#1,PG-087,"## Slack scopes
+| Scope | Purpose | Required |
+|---|---|---|
+| channels:read | List public channels | yes |
+| chat:write | Post messages |  |
+## Channel access
+Add the Slack app to each channel it should post in."
+PG-088#1,PG-088,"## Change the billing email
+Go to Settings, open Billing and edit the invoice email field.
+## Owner account required
+Only the workspace owner account can change the billing contact."
+PG-089#1,PG-089,"## Breaking inheritance
+Open the share menu on the child page and choose Only people with access. Inheritance stops there, and new parent members will not see the child unless"
+PG-090#1,PG-090,"## Review cadence
+Access reviews run every quarter.
+| Page | Owner | Last review |
+|---|---|---|
+| Billing | Finance lead | 2026-09-30 |
+| Security | IT admin |  |"
+PG-091#1,PG-091,"## Upgrade steps
+Open Settings, choose Plans, select Business, and confirm the seat count before you save.
+## When new seats are billed
+Seats added after the upgrade are billed from the day they are added."
+PG-092#1,PG-092,"## Install the GitHub app
+Go to Settings, open Connections, and install the GitHub app for your organisation.
+## Choose repositories
+Select only the repositories the teamspace needs, then click Save to finish."
+PG-093#1,PG-093,"## Who must enable it
+Guests with access to any teamspace must turn on two-factor authentication.
+## Exceptions
+- Guests added through a single shared page
+- Guests on a time-limited trial"
+PG-094#1,PG-094,"## Q: Who is a member?
+A member is anyone with a full seat on the workspace plan.
+## Q: How is a guest different?
+A guest can only see pages they were invited to and does not use a full seat."
+PG-095#1,PG-095,"## Export steps
+Open the page menu, choose Export, and pick Markdown, HTML or PDF.
+## Attachment limits
+Files larger than 5 GB are not included in a workspace export."
+PG-096#1,PG-096,"## Before you start
+Confirm the new admin already has an owner account on the workspace.
+## Handoff steps
+Open Members, select the new admin, choose Make owner, then remove the old owner."
+PG-097#1,PG-097,"## Before you start
+You need to be a teamspace owner or admin to connect Slack. Pick the channels that should receive page updates, then choose which teamspace events to post."
+PG-098#1,PG-098,"Sync moved to Thursday from next week, same time and room."
+PG-099#1,PG-099,"## Eligibility
+Annual Plus and Business plans can be refunded within 30 days of purchase. Monthly plans are not refunded after the billing date has passed, so check the renewal date before you ask."
+PG-100#1,PG-100,"## Annual plans
+Annual plans can be refunded within 30 days of purchase.
+Monthly plans are not refundable after the billing date."
+PG-101#1,PG-101,"## Permissions
+| Role | Can view | Can edit |  |
+|---|---|---|---|
+| Guest | yes | no |  |
+| Editor | yes | yes | extra |
+| Admin | yes | yes | yes |"
+PG-102#1,PG-102,"## When are charges posted?
+Monthly charges post on the day of the month you first subscribed. Charges made on the billing date are not refunded, even if you cancel the same day."
+PG-103#1,PG-103,"## Who can change billing details
+Only the workspace owner account can change the billing contact, the payment method, or the tax ID on file."
+PG-104#1,PG-104,"## Remove access
+Within one business day of an exit, the team admin removes the person from every teamspace, revokes their Slack and Google Drive links, and moves any pages they own to a teammate. Their guest access is removed last, then"
+PG-105#1,PG-105,"## Requirements
+Any third-party app must support SSO through the workspace identity provider. Workspace admin approval is required before the app is connected."
+PG-106#1,PG-106,"## Action items
+Priya to send the seat list to billing. Marcus to book the teamspace walkthrough for new hires."
+PG-107#1,PG-107,"## Can edit and can view
+Steps
+Open the page, click Share, then set Can edit or Can view for each person."
+PG-108#1,PG-108,"## Upgrade
+Open billing settings, choose the new plan and confirm. The change applies at once.
+## Downgrade
+Downgrades take effect at the next billing date."
+PG-109#1,PG-109,"## Milestones
+| Milestone | Owner | Due |
+|---|---|---|
+| Export member list | Dana | 2026-11-20 |
+| Revoke stale guests | Omar | 2026-12-04 |"
+PG-110#1,PG-110,"## Which Drive files sync?
+Drive files appear as embeds. They do not copy into the page.
+## Can I link a Drive folder?
+Yes, paste the folder link into any page."
+PG-111#1,PG-111,"## Seat count changes
+Invoices are based on the number of paid seats at the start of each billing cycle. Seats added mid-cycle are charged pro-rata and the total shows the"
+PG-112#1,PG-112,"## Scope
+Pages moved to Trash are kept for 30 days and can be restored by workspace owners. After that they are permanently deleted."
+PG-113#1,PG-113,"## Can guests see Help Center drafts?
+No. Guests can only view published Help Center pages. Unpublished drafts are visible only to members of the Help Center teamspace who have edit access."
+PG-114#1,PG-114,"## Seat limits per plan
+| Plan | Admins | Seats |  |
+|---|---|---|---|
+| Plus | 2 | 10 |  |
+| Business | 5 | 50 | extra |
+| Enterprise | 10 | unlimited |  |"
+PG-115#1,PG-115,"## New hire setup steps
+1. Accept the workspace invite from your manager.
+2. Join #general and your team channel in Slack.
+3. Open the onboarding page and tick each item as you finish it."
+PG-116#1,PG-116,"## Who to contact
+Report suspected security incidents in the #security-incidents Slack channel right away.
+## Escalation
+If nobody replies within 30 minutes, page the on-call security engineer through the escalation tool."
+PG-117#1,PG-117,"## Steps to invite a teammate
+1. Open Settings and click Members.
+2. Enter the email and pick Edit or View.
+3. Click Invite and check the seat count."
+PG-118#1,PG-118,"## Quarterly review
+| Guest | Owner | Last reviewed |
+|---|---|---|
+| Dana Liu | Mateo R. | 2026-10-01 |
+| Ops vendor | Leila S. |  |
+Remove any guest with no reviewed date, or ask the owner to confirm access."
+PG-119#1,PG-119,"Attendees: Noor, Dev, Priya and Sam. Action: Noor adds retrieval log fields to the Phoenix trace template by 2026-10-27."
+PG-120#1,PG-120,"## Connect the account
+Steps
+Open Settings, choose Connections, pick Google Drive and sign in with the workspace owner account.
+Drive files appear in search after the first sync."
