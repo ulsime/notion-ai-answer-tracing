@@ -1,0 +1,5 @@
+arize-phoenix==22.1.0
+arize-phoenix-otel==0.17.3
+openai==3.66.0
+openinference-instrumentation-openai==0.1.78
+python-dotenv==1.2.1
